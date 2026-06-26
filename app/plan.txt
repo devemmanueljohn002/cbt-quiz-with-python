@@ -1,0 +1,42 @@
+backend/
+│
+├── app/
+│   ├── auth/
+│   │   ├── jwt_handler.py
+│   │   ├── password.py
+│   │   └── dependencies.py
+│   │
+│   ├── database/
+│   │   ├── base.py
+│   │   ├── database.py
+│   │   └── init_db.py
+│   │
+│   ├── models/
+│   │   ├── user.py
+│   │   ├── quiz.py
+│   │   ├── question.py
+│   │   └── attempt.py
+│   │
+│   ├── routers/
+│   │   ├── auth.py
+│   │   ├── quizzes.py
+│   │   ├── questions.py
+│   │   └── attempts.py
+│   │
+│   ├── schemas/
+│   │   ├── user.py
+│   │   ├── quiz.py
+│   │   ├── question.py
+│   │   ├── attempt.py
+│   │   └── token.py
+│   │
+│   ├── services/
+│   │   ├── auth_service.py
+│   │   ├── quiz_service.py
+│   │   ├── question_service.py
+│   │   └── attempt_service.py
+│   │
+│   └── main.py
+│
+├── requirements.txt
+└── .env
